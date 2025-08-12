@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.container .dateTimeContainer{
+  text-align: center;
+}
+
+.container .dateTimeContainer h3{
+  font-size: 3rem;
+}
